@@ -1,3 +1,17 @@
 #EXTM3U
+#EXTINF:-1,TV Cultura
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+#EXTINF:-1,TV Globo
+https://gerenciar.vivatele.com:443/viva_padrao/viva2384/1
 #EXTINF:-1,SBT
 https://aovivo.maissbt.com/v1/manifest/215c0da80606fed29372070168106400a6ca7e1a/SSAI_TITAN_V3/8b8576f7-a477-4b50-ab1a-74f383daaf0c/3.m3u8
+#EXTINF:-1,Record TV
+https://gerenciar.vivatele.com:443/live/viva_padrao/viva2384/13.m3u8
+#EXTINF:-1,SBT News
+https://amg00527-amg00527c5-amgplt0026.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00527-amg00527c5-amgplt0026/playlist.m3u8
+#EXTINF:-1,geTV Esportes
+https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/360p-cc/index.m3u8
+#EXTINF:-1,Loading TV
+https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
+#EXTINF:-1,TV RÁ TIM BUM
+https://gerenciar.vivatele.com:443/viva_padrao/viva2384/15
